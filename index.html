@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema com console.log</title>
+</head>
+<body>
+  <script>
+    // Pede o nome e os números pelo prompt
+    var nome = prompt ("Olá, digite seu nome")
+    console.log(`Olá, ${nome}!  Bem-vindo(a) à calculadora Kairos.`);
+
+    //  SOMA 
+    let n1 = Number(prompt("Digite o primeiro número para somar:"));
+    let n2 = Number(prompt("Digite o segundo número para somar:"));
+    let soma = n1 + n2;
+    console.log(` Soma: ${n1} + ${n2} = ${soma}`);
+
+    //SUBTRAÇÃO 
+    let n3 = Number(prompt("Digite o primeiro número para subtrair:"));
+    let n4 = Number(prompt("Digite o segundo número para subtrair:"));
+    let sub = n3 - n4;
+    console.log(` Subtração: ${n3} - ${n4} = ${sub}`);
+
+    //  MULTIPLICAÇÃO 
+    let n5 = Number(prompt("Digite o primeiro número para multiplicar:"));
+    let n6 = Number(prompt("Digite o segundo número para multiplicar:"));
+    let mult = n5 * n6;
+    console.log(` Multiplicação: ${n5} × ${n6} = ${mult}`);
+
+    //DIVISÃO 
+    let n7 = Number(prompt("Digite o primeiro número para dividir:"));
+    let n8 = Number(prompt("Digite o segundo número para dividir:"));
+
+    // Mensagem final
+    console.log(`====================================`);
+    console.log(`Cálculos concluídos, ${nome}`);
+    console.log(`Obrigado por usar a Calculadora Kairos!`);
+  </script>
+</body>
+</html>
